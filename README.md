@@ -5,7 +5,7 @@ REST API behind **ByteBooks**, a community book catalog: readers browse books by
 **Live demo:** [bytebooks.lautaromoreyra.dev](https://bytebooks.lautaromoreyra.dev) · Frontend: [bytebooks-frontend](https://github.com/lautaromoreyraa/bytebooks-frontend)
 
 ![Java](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-9-4479A1?logo=mysql&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-migrations-CC0200?logo=flyway&logoColor=white)
 ![Testcontainers](https://img.shields.io/badge/tests-Testcontainers-2496ED?logo=docker&logoColor=white)
